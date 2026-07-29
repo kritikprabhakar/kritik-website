@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kritik Prabhakar - AI/ML Developer & Engineer | Machine Learning, Deep Learning, Computer Vision, NLP, Full-Stack & DevOps">
+<title>Home — KRITIK PRABHAKAR | AI/ML Developer & Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{void:"#070a12",panel:"#101626",ink:"#eef2ff",muted:"#909bb5",amber:"#ffb454",violet:"#8b7cf6",cyan:"#5eead4"},fontFamily:{display:['Space Grotesk','sans-serif'],body:['Inter','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body grid-bg">
+<canvas id="neural-bg" aria-hidden="true"></canvas><div class="vignette" aria-hidden="true"></div>
+
+<header class="fixed top-0 inset-x-0 z-40 border-b border-white/5 bg-void/75 backdrop-blur-xl">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<a href="index.html" class="font-mono text-sm group flex items-center gap-2"><span class="text-amber group-hover:text-cyan transition-colors">[</span> <span class="font-bold tracking-wider text-ink">KRITIK PRABHAKAR</span> <span class="text-amber group-hover:text-cyan transition-colors">]</span><span class="text-muted hidden xl:inline font-normal"> // AI/ML Developer & Engineer</span></a>
+<nav id="nav-menu" aria-label="Main navigation" class="hidden md:flex flex-col md:flex-row gap-1 md:gap-7 font-mono text-xs absolute md:static top-full left-0 right-0 bg-void md:bg-transparent px-6 md:px-0 py-4 md:py-0 border-b md:border-0 border-white/5">
+<a href="index.html" class="nav-link active py-2 md:py-0" aria-current="page">home</a>
+<a href="about.html" class="nav-link py-2 md:py-0">about</a>
+<a href="projects.html" class="nav-link py-2 md:py-0">projects</a>
+<a href="skills.html" class="nav-link py-2 md:py-0">skills</a>
+<a href="education.html" class="nav-link py-2 md:py-0">education</a>
+<a href="contact.html" class="nav-link py-2 md:py-0">contact</a>
+</nav>
+<button id="nav-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false" class="md:hidden border border-white/10 rounded-lg px-3 py-2 font-mono text-xs">menu</button>
+</div>
+</header>
+
+<main class="min-h-screen flex flex-col justify-center pt-32 pb-16">
+<section class="max-w-7xl mx-auto px-6 py-12 w-full grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<p class="font-mono text-amber text-sm mb-5 reveal flex items-center gap-2.5">
+  <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber animate-ping"></span> // hello_world.py — AI/ML Developer & Engineer
+</p>
+<h1 class="font-display text-4xl sm:text-6xl font-bold leading-[1.08] reveal">
+  Building <span class="gradient-text">intelligent systems</span> from model development to deployment.
+</h1>
+<p class="text-muted text-base sm:text-lg max-w-2xl mt-6 leading-relaxed reveal">
+  I'm <b class="text-ink font-semibold">Kritik Prabhakar</b>, a Computer Science Engineer specializing in <span class="text-cyan font-medium">Machine Learning</span>, <span class="text-violet font-medium">Deep Learning</span>, <span class="text-amber font-medium">Computer Vision</span>, <span class="text-pink font-medium">NLP</span>, <span class="text-emerald-400 font-medium">Full-Stack Development</span>, and <span class="text-sky-400 font-medium">DevOps</span>.
+</p>
+
+<div class="flex flex-wrap gap-4 mt-8 reveal">
+  <a class="btn btn-primary" href="projects.html">explore_projects() →</a>
+  <a class="btn" href="contact.html">contact_me()</a>
+  <a class="btn" href="#" data-copy="kritik08prabhakar@gmail.com" title="Click to copy email">copy_email 📋</a>
+</div>
+
+<div class="flex flex-wrap gap-2.5 mt-8 reveal">
+  <span class="tag">Machine Learning</span>
+  <span class="tag">Deep Learning</span>
+  <span class="tag">Computer Vision</span>
+  <span class="tag">NLP & Speech</span>
+  <span class="tag">MERN Stack</span>
+  <span class="tag">FastAPI & Flask</span>
+  <span class="tag">Docker & Kubernetes</span>
+  <span class="tag">GCP & Cloud</span>
+</div>
+</div>
+
+<div class="relative reveal flex flex-col items-center justify-center space-y-8">
+  <!-- Interactive Character Mascot "Byte" Slot -->
+  <div id="hero-mascot-slot" class="w-full flex justify-center"></div>
+
+  <!-- Interactive Profile Card -->
+  <div class="panel panel-hover rounded-2xl p-8 w-full max-w-lg">
+    <div class="flex items-center justify-between mb-5">
+      <div class="flex gap-2">
+        <i class="w-3 h-3 rounded-full bg-red-500/80"></i>
+        <i class="w-3 h-3 rounded-full bg-yellow-500/80"></i>
+        <i class="w-3 h-3 rounded-full bg-green-500/80"></i>
+      </div>
+      <span class="font-mono text-xs text-muted">kritik_profile.py</span>
+    </div>
+    <pre class="font-mono text-xs sm:text-sm leading-7 overflow-auto text-ink"><span class="text-violet">class</span> <span class="text-amber">AIMLEngineer</span>:
+    name = <span class="text-amber">"Kritik Prabhakar"</span>
+    title = <span class="text-amber">"AI/ML Developer & Engineer"</span>
+
+    expertise = [
+        <span class="text-amber">"machine_learning"</span>,
+        <span class="text-amber">"deep_learning_cnn_rnn"</span>,
+        <span class="text-amber">"computer_vision_opencv"</span>,
+        <span class="text-amber">"nlp_text_emotion"</span>,
+        <span class="text-amber">"mern_fullstack"</span>,
+        <span class="text-amber">"devops_docker_k8s"</span>
+    ]
+
+    <span class="text-violet">def</span> deploy_system(self, project):
+        <span class="text-violet">return</span> FullStackAI(
+            model=train_neural_net(),
+            backend=Flask_or_FastAPI(),
+            frontend=React_MERN(),
+            container=Docker_Kubernetes()
+        )</pre>
+  </div>
+</div>
+</section>
+
+<!-- "What I Do" Overview Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="text-center max-w-3xl mx-auto mb-12">
+    <p class="font-mono text-amber text-xs tracking-widest uppercase reveal">// CORE_CAPABILITIES</p>
+    <h2 class="font-display text-3xl sm:text-5xl font-bold mt-2 reveal">What <span class="gradient-text">I Do</span></h2>
+    <p class="text-muted text-sm sm:text-base mt-4 reveal">Designing, training, evaluating, and deploying end-to-end intelligent engineering systems.</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Card 1 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-amber/10 border border-amber/30 flex items-center justify-center text-2xl">
+        🧠
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">Artificial Intelligence & ML</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Designing, training, evaluating, and integrating ML/DL models. Expertise in neural networks, CNNs, RNNs, classification, feature engineering, and model optimization.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">TensorFlow</span>
+        <span class="tag">Keras</span>
+        <span class="tag">Scikit-learn</span>
+        <span class="tag">PyTorch</span>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-cyan/10 border border-cyan/30 flex items-center justify-center text-2xl">
+        👁️
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">Computer Vision</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Extracting meaningful information from images and video streams. Developed 7-class facial emotion recognition (Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise) with Haar Cascades & CNNs.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">OpenCV</span>
+        <span class="tag">Haar Cascade</span>
+        <span class="tag">CNN</span>
+        <span class="tag">Real-Time Video</span>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-violet/10 border border-violet/30 flex items-center justify-center text-2xl">
+        💬
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">Natural Language Processing</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Sequence-based neural networks for textual context & emotion analysis. Tokenization, sequence processing, embeddings, RNN architectures, and speech-to-text translation pipelines.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">NLP</span>
+        <span class="tag">RNN</span>
+        <span class="tag">Embeddings</span>
+        <span class="tag">Speech APIs</span>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-pink/10 border border-pink/30 flex items-center justify-center text-2xl">
+        💻
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">Full-Stack Development</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Building complete web applications around AI models. MERN stack (MongoDB, Express, React, Node.js), Python Flask/FastAPI backends, REST APIs, and responsive interactive UIs.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">React.js</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Flask</span>
+        <span class="tag">FastAPI</span>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/30 flex items-center justify-center text-2xl">
+        🚀
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">DevOps & Cloud Deployment</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Reproducible, maintainable, and scalable workflows. Containerizing AI models with Docker, managing clusters with Kubernetes, automated CI/CD with Jenkins, and GCP cloud deployment.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">Docker</span>
+        <span class="tag">Kubernetes</span>
+        <span class="tag">Jenkins</span>
+        <span class="tag">GCP</span>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="panel panel-hover rounded-2xl p-8 reveal space-y-4">
+      <div class="w-12 h-12 rounded-xl bg-sky-400/10 border border-sky-400/30 flex items-center justify-center text-2xl">
+        📱
+      </div>
+      <h3 class="font-display text-xl font-bold text-ink">Edge AI & Mobile Optimization</h3>
+      <p class="text-muted text-xs leading-relaxed">
+        Converting models to TensorFlow Lite for low-latency inference on resource-constrained mobile devices, IoT, and edge environments for practical real-world usage.
+      </p>
+      <div class="pt-4 border-t border-white/10 flex flex-wrap gap-2">
+        <span class="tag">TensorFlow Lite</span>
+        <span class="tag">React Native</span>
+        <span class="tag">Optimization</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Featured Projects Preview Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+    <div>
+      <p class="font-mono text-amber text-xs tracking-widest uppercase reveal">// FEATURED_PORTFOLIO</p>
+      <h2 class="font-display text-3xl sm:text-5xl font-bold mt-2 reveal">Featured <span class="gradient-text">Projects</span></h2>
+    </div>
+    <a class="btn font-mono text-xs reveal" href="projects.html">View All 5 Projects →</a>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Project 1 -->
+    <article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between">
+          <p class="font-mono text-xs text-amber font-semibold">01 // COMPUTER VISION</p>
+          <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-cyan/10 text-cyan border border-cyan/20">Real-Time CNN</span>
+        </div>
+        <h3 class="font-display text-2xl font-bold mt-4 text-ink">Facial Emotion Recognition System</h3>
+        <p class="text-muted text-xs leading-relaxed mt-3">
+          Detects human faces using OpenCV Haar Cascades and classifies expressions into 7 categories (Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise) using a trained CNN pipeline on 48×48 images.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-5">
+          <span class="tag">Python</span>
+          <span class="tag">TensorFlow/Keras</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">CNN</span>
+        </div>
+      </div>
+      <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+        <a class="btn py-2 px-3.5 text-xs" href="projects.html">Learn More →</a>
+        <span class="font-mono text-xs text-amber font-semibold">7 Emotion Classes</span>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between">
+          <p class="font-mono text-xs text-amber font-semibold">02 // AI FOR AGRICULTURE</p>
+          <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-emerald-400/10 text-emerald-400 border border-emerald-400/20">TF Lite + Cloud</span>
+        </div>
+        <h3 class="font-display text-2xl font-bold mt-4 text-ink">Crop Disease Detection</h3>
+        <p class="text-muted text-xs leading-relaxed mt-3">
+          Identifies Early Blight, Late Blight, and healthy potato leaves using Digital Image Processing & CNNs. Features TensorFlow Lite optimization, FastAPI backend, React frontend, and GCP cloud deployment.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-5">
+          <span class="tag">TensorFlow</span>
+          <span class="tag">TF Lite</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React.js</span>
+          <span class="tag">GCP</span>
+        </div>
+      </div>
+      <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+        <a class="btn py-2 px-3.5 text-xs" href="projects.html">Learn More →</a>
+        <span class="font-mono text-xs text-emerald-400 font-semibold">Potato Leaf AI</span>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between">
+      <div>
+        <div class="flex items-center justify-between">
+          <p class="font-mono text-xs text-amber font-semibold">03 // NLP & DEEP LEARNING</p>
+          <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-violet/10 text-violet border border-violet/20">RNN Text Classifier</span>
+        </div>
+        <h3 class="font-display text-2xl font-bold mt-4 text-ink">Text Emotion Detection</h3>
+        <p class="text-muted text-xs leading-relaxed mt-3">
+          NLP-based system processing raw text into word embeddings and evaluating contextual sequential relationships with Recurrent Neural Networks (RNNs) for multiclass emotion analysis.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-5">
+          <span class="tag">Python</span>
+          <span class="tag">NLP</span>
+          <span class="tag">RNN</span>
+          <span class="tag">Keras</span>
+          <span class="tag">Embeddings</span>
+        </div>
+      </div>
+      <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+        <a class="btn py-2 px-3.5 text-xs" href="projects.html">Learn More →</a>
+        <span class="font-mono text-xs text-violet font-semibold">RNN Architecture</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Live AI Model Playground Section -->
+<section class="max-w-7xl mx-auto px-6 py-16">
+  <div class="text-center max-w-3xl mx-auto mb-12">
+    <p class="font-mono text-amber text-xs tracking-widest uppercase reveal">// INTERACTIVE_DEMO & GAME</p>
+    <h2 class="font-display text-3xl sm:text-5xl font-bold mt-2 reveal">Live <span class="gradient-text">AI Playground & Game</span></h2>
+    <p class="text-muted text-sm mt-4 reveal">Explore real-time neural vision classification, live text sentiment parsing, or play the Neural Weight Trainer Game!</p>
+  </div>
+
+  <div class="playground-card panel reveal" id="model-playground">
+    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5 mb-8">
+      <div class="flex flex-wrap gap-3" id="playground-tabs">
+        <button class="playground-tab active" data-tab="cv">👁️ 7-Emotion Vision Model</button>
+        <button class="playground-tab" data-tab="nlp">💬 Text Emotion & Sentiment</button>
+        <button class="playground-tab" data-tab="game">🎮 Neural Trainer Game</button>
+      </div>
+      <div class="font-mono text-xs text-cyan flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-cyan animate-pulse"></span> Inference Engine: Active (TensorFlow/Keras CNN)
+      </div>
+    </div>
+
+    <!-- CV Tab Content -->
+    <div id="cv-playground-content" class="grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <p class="font-mono text-xs text-amber font-semibold">// SELECT_EMOTION_CLASS (7 Categories)</p>
+        <div class="grid grid-cols-4 sm:grid-cols-4 gap-2">
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-violet/40 hover:border-violet text-center font-mono text-xs active-sample" data-emotion="Happy" data-score="98.6%" data-latency="12ms">
+            <span class="text-xl block mb-1">😃</span> Happy
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs" data-emotion="Surprise" data-score="97.4%" data-latency="11ms">
+            <span class="text-xl block mb-1">😮</span> Surprise
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs" data-emotion="Neutral" data-score="96.1%" data-latency="13ms">
+            <span class="text-xl block mb-1">😐</span> Neutral
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs" data-emotion="Angry" data-score="94.8%" data-latency="15ms">
+            <span class="text-xl block mb-1">😠</span> Angry
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs" data-emotion="Sad" data-score="93.5%" data-latency="14ms">
+            <span class="text-xl block mb-1">😢</span> Sad
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs" data-emotion="Fear" data-score="92.1%" data-latency="16ms">
+            <span class="text-xl block mb-1">😨</span> Fear
+          </button>
+          <button class="sample-img-btn p-2.5 rounded-xl bg-black/40 border border-white/10 hover:border-violet text-center font-mono text-xs col-span-2" data-emotion="Disgust" data-score="91.4%" data-latency="15ms">
+            <span class="text-xl block mb-1">🤢</span> Disgust
+          </button>
+        </div>
+
+        <!-- Canvas Visual Face & Landmark Renderer -->
+        <div class="mt-4">
+          <p class="font-mono text-xs text-muted mb-2">// REALTIME_OPENCV_HAAR_CASCADE_CANVAS</p>
+          <canvas id="cv-face-canvas" class="face-render-canvas"></canvas>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-xl bg-black/50 border border-white/10 space-y-4 font-mono text-xs">
+        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+          <span class="text-muted">Detected Expression</span>
+          <span class="text-cyan font-bold text-sm" id="cv-result-label">Happy (Detected)</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-muted">Model Confidence</span>
+          <span class="text-amber font-bold" id="cv-result-score">98.6%</span>
+        </div>
+        <div class="prob-meter">
+          <div class="prob-meter-fill" id="cv-prob-bar" data-initial-width="98.6%"></div>
+        </div>
+        <div class="flex justify-between items-center text-xs text-muted pt-3 border-t border-white/5">
+          <span>Latency: <b class="text-ink" id="cv-latency">12ms</b></span>
+          <span>Arch: <b>48×48 Grayscale CNN</b></span>
+        </div>
+        <div class="pt-2 text-[11px] text-muted leading-normal border-t border-white/5">
+          <span class="text-amber font-semibold">Classes:</span> Angry · Disgust · Fear · Happy · Neutral · Sad · Surprise
+        </div>
+      </div>
+    </div>
+
+    <!-- NLP Tab Content -->
+    <div id="nlp-playground-content" class="hidden grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <p class="font-mono text-xs text-amber font-semibold">// LIVE_TEXT_EMOTION_ANALYZER</p>
+        <textarea id="nlp-input-text" rows="3" class="w-full bg-black/40 border border-white/10 rounded-xl p-3.5 font-mono text-xs text-ink focus:outline-none focus:border-cyan" placeholder="Type a sentence to test as-you-type RNN text emotion classification...">Building intelligent AI systems with TensorFlow, PyTorch and Flask brings amazing accuracy and practical value!</textarea>
+        
+        <div>
+          <p class="font-mono text-xs text-muted mb-2">// TOKEN_EMBEDDINGS_HEATMAP</p>
+          <div id="nlp-tokens-container" class="p-3 rounded-xl bg-black/40 border border-white/10 min-h-[60px]"></div>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-xl bg-black/50 border border-white/10 space-y-4 font-mono text-xs">
+        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+          <span class="text-muted">Predicted Sentiment</span>
+          <span class="text-emerald-400 font-bold text-sm" id="nlp-result-label">POSITIVE (0.992)</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-muted">Confidence Score</span>
+          <span class="text-amber font-bold" id="nlp-result-score">99.2%</span>
+        </div>
+        <div class="prob-meter">
+          <div class="prob-meter-fill" id="nlp-prob-bar" data-initial-width="99.2%"></div>
+        </div>
+        <div class="flex justify-between items-center text-xs text-muted pt-3 border-t border-white/5">
+          <span>Model: <b>RNN Text Classifier</b></span>
+          <span>Tokenizer: <b>Sequential Embeddings</b></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Neural Trainer Game Tab Content -->
+    <div id="game-playground-content" class="hidden grid lg:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <p class="font-mono text-xs text-amber font-semibold">// NEURAL_WEIGHT_TRAINER_GAME 🎮</p>
+        <p class="text-muted text-xs leading-relaxed">Adjust hyperparameters below and launch live CNN model training to observe convergence, loss decay, and accuracy optimization in real-time!</p>
+        
+        <div class="space-y-4 font-mono text-xs bg-black/40 p-5 rounded-xl border border-white/10">
+          <div>
+            <div class="flex justify-between mb-1.5">
+              <span class="text-muted">Learning Rate (α):</span>
+              <span class="text-cyan font-bold" id="lr-val">0.001</span>
+            </div>
+            <input type="range" id="lr-slider" min="0.0001" max="0.01" step="0.0005" value="0.001" class="w-full accent-cyan cursor-pointer" title="Learning Rate slider" aria-label="Learning Rate slider">
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-1.5">
+              <span class="text-muted">Target Epochs:</span>
+              <span class="text-amber font-bold" id="epochs-val">20</span>
+            </div>
+            <input type="range" id="epochs-slider" min="5" max="50" step="5" value="20" class="w-full accent-amber cursor-pointer" title="Epochs slider" aria-label="Epochs slider">
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-1.5">
+              <span class="text-muted">Batch Size:</span>
+              <span class="text-violet font-bold" id="batch-val">32</span>
+            </div>
+            <select id="batch-select" class="w-full bg-black/60 border border-white/10 rounded-lg px-3 py-2 text-ink focus:outline-none focus:border-cyan cursor-pointer" title="Batch size selector" aria-label="Batch size selector">
+              <option value="16">16 (Micro-Batch)</option>
+              <option value="32" selected>32 (Balanced Standard)</option>
+              <option value="64">64 (Fast GPU Pipeline)</option>
+              <option value="128">128 (High Throughput)</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary w-full py-3 mt-2 text-xs" id="start-train-btn">▶ Start Model Training Epochs</button>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-xl bg-black/50 border border-white/10 space-y-4 font-mono text-xs">
+        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+          <span class="text-muted">Training Status</span>
+          <span class="text-emerald-400 font-bold text-sm" id="train-status-label">READY (Idle)</span>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-center mb-1.5">
+            <span class="text-muted">Validation Accuracy</span>
+            <span class="text-cyan font-bold" id="train-acc-val">0.0%</span>
+          </div>
+          <div class="prob-meter">
+            <div class="prob-meter-fill" id="train-acc-bar" data-initial-width="0%"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-center mb-1.5">
+            <span class="text-muted">Cross-Entropy Loss</span>
+            <span class="text-amber font-bold" id="train-loss-val">2.450</span>
+          </div>
+          <div class="prob-meter">
+            <div class="prob-meter-fill" id="train-loss-bar" data-initial-width="100%"></div>
+          </div>
+        </div>
+
+        <!-- Canvas Loss Curve -->
+        <div class="pt-2">
+          <div class="flex justify-between items-center text-[11px] text-muted mb-1.5">
+            <span>// REALTIME_LOSS_CURVE_GRAPH</span>
+            <span class="text-cyan" id="train-epoch-counter">Epoch 0/0</span>
+          </div>
+          <canvas id="train-graph-canvas" class="w-full h-28 bg-black/60 border border-white/10 rounded-xl block"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-white/5 py-10 bg-void">
+<div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row gap-4 justify-between items-center text-muted font-mono text-xs">
+  <p>© <span id="year"></span> KRITIK PRABHAKAR // Built for intelligent systems.</p>
+  <p class="text-amber">Python · TensorFlow · OpenCV · RNN · Flask · MERN · DevOps</p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

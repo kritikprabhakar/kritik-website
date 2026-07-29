@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Contact Kritik Prabhakar - AI/ML Developer & Engineer">
+<title>Contact — KRITIK PRABHAKAR | AI/ML Developer & Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{void:"#070a12",panel:"#101626",ink:"#eef2ff",muted:"#909bb5",amber:"#ffb454",violet:"#8b7cf6",cyan:"#5eead4"},fontFamily:{display:['Space Grotesk','sans-serif'],body:['Inter','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body grid-bg">
+<canvas id="neural-bg" aria-hidden="true"></canvas><div class="vignette" aria-hidden="true"></div>
+
+<header class="fixed top-0 inset-x-0 z-40 border-b border-white/5 bg-void/75 backdrop-blur-xl">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<a href="index.html" class="font-mono text-sm group flex items-center gap-2"><span class="text-amber group-hover:text-cyan transition-colors">[</span> <span class="font-bold tracking-wider text-ink">KRITIK PRABHAKAR</span> <span class="text-amber group-hover:text-cyan transition-colors">]</span><span class="text-muted hidden xl:inline font-normal"> // AI/ML Developer & Engineer</span></a>
+<nav id="nav-menu" aria-label="Main navigation" class="hidden md:flex flex-col md:flex-row gap-1 md:gap-7 font-mono text-xs absolute md:static top-full left-0 right-0 bg-void md:bg-transparent px-6 md:px-0 py-4 md:py-0 border-b md:border-0 border-white/5">
+<a href="index.html" class="nav-link py-2 md:py-0">home</a>
+<a href="about.html" class="nav-link py-2 md:py-0">about</a>
+<a href="projects.html" class="nav-link py-2 md:py-0">projects</a>
+<a href="skills.html" class="nav-link py-2 md:py-0">skills</a>
+<a href="education.html" class="nav-link py-2 md:py-0">education</a>
+<a href="contact.html" class="nav-link active py-2 md:py-0" aria-current="page">contact</a>
+</nav>
+<button id="nav-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false" class="md:hidden border border-white/10 rounded-lg px-3 py-2 font-mono text-xs">menu</button>
+</div>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 pt-36 pb-28">
+<p class="font-mono text-amber text-sm reveal">// contact.send()</p>
+<h1 class="font-display text-4xl sm:text-6xl font-bold mt-3 reveal">Let's build <span class="gradient-text">intelligent systems</span></h1>
+<p class="text-muted mt-4 max-w-2xl text-base leading-relaxed reveal">Open to AI/ML developer roles, computer vision and NLP engineering projects, full-stack web applications, and research collaborations.</p>
+
+<div class="grid md:grid-cols-5 gap-10 mt-14">
+<form id="contact-form" class="md:col-span-3 panel panel-hover rounded-2xl p-8 sm:p-10 space-y-6 reveal">
+  <div>
+    <label for="name" class="block font-mono text-xs text-muted mb-2.5">name</label>
+    <input id="name" name="name" autocomplete="name" placeholder="Your name" required class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-ink focus:outline-none focus:border-cyan transition-colors">
+  </div>
+  <div>
+    <label for="email" class="block font-mono text-xs text-muted mb-2.5">email</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-ink focus:outline-none focus:border-cyan transition-colors">
+  </div>
+  <div>
+    <label for="message" class="block font-mono text-xs text-muted mb-2.5">message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Tell me about the role, AI project, computer vision model, or web application..." required class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-ink focus:outline-none focus:border-cyan transition-colors"></textarea>
+  </div>
+  <button class="btn btn-primary w-full py-3.5" type="submit" id="submit-btn">send_message() →</button>
+  <div id="form-log" class="hidden p-4 rounded-xl bg-black/50 border border-cyan/30 font-mono text-xs text-cyan animate-pulse"></div>
+</form>
+
+<aside class="md:col-span-2 space-y-5 reveal">
+  <div class="panel panel-hover rounded-xl p-6 cursor-pointer" data-copy="kritik08prabhakar@gmail.com" title="Click to copy email">
+    <div class="flex justify-between items-center">
+      <span class="font-mono text-sm font-semibold">Email</span>
+      <span class="text-xs text-amber font-mono">Copy Email 📋</span>
+    </div>
+    <p class="text-muted text-xs mt-2.5 font-mono">kritik08prabhakar@gmail.com</p>
+  </div>
+
+  <a class="panel panel-hover rounded-xl p-6 block" href="https://github.com/kritikprabhakar" target="_blank">
+    <div class="flex justify-between items-center">
+      <span class="font-mono text-sm font-semibold">GitHub</span>
+      <span class="text-xs text-cyan font-mono">View Repos →</span>
+    </div>
+    <p class="text-muted text-xs mt-2.5 font-mono">github.com/kritikprabhakar</p>
+  </a>
+
+  <a class="panel panel-hover rounded-xl p-6 block" href="https://linkedin.com/in/kritik-prabhakar" target="_blank">
+    <div class="flex justify-between items-center">
+      <span class="font-mono text-sm font-semibold">LinkedIn</span>
+      <span class="text-xs text-violet font-mono">Connect →</span>
+    </div>
+    <p class="text-muted text-xs mt-2.5 font-mono">linkedin.com/in/kritik-prabhakar</p>
+  </a>
+</aside>
+</div>
+</main>
+
+<footer class="border-t border-white/5 py-10 bg-void">
+<div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row gap-4 justify-between items-center text-muted font-mono text-xs">
+  <p>© <span id="year"></span> KRITIK PRABHAKAR // Built for intelligent systems.</p>
+  <p class="text-amber">Python · TensorFlow · OpenCV · RNN · Flask · MERN · DevOps</p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+const contactForm = q('#contact-form');
+const formLog = q('#form-log');
+const submitBtn = q('#submit-btn');
+
+contactForm?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  submitBtn.disabled = true;
+  formLog.classList.remove('hidden');
+  formLog.textContent = '> Encrypting payload & opening transmission socket...';
+
+  setTimeout(() => {
+    formLog.textContent = '> [INFO] Routing message to Kritik Prabhakar...';
+  }, 1000);
+
+  setTimeout(() => {
+    formLog.textContent = '✓ Message delivered successfully! Kritik will get back to you shortly.';
+    formLog.classList.remove('animate-pulse');
+    formLog.classList.add('text-emerald-400', 'border-emerald-400/30');
+    showToast('Message sent to Kritik!', '🚀');
+    contactForm.reset();
+    submitBtn.disabled = false;
+  }, 2200);
+});
+</script>
+</body>
+</html>

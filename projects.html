@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Featured AI/ML & Full-Stack Projects by Kritik Prabhakar - Computer Vision, NLP, Agriculture AI, Speech Translation, MERN Platform">
+<title>Projects — KRITIK PRABHAKAR | AI/ML Developer & Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{void:"#070a12",panel:"#101626",ink:"#eef2ff",muted:"#909bb5",amber:"#ffb454",violet:"#8b7cf6",cyan:"#5eead4"},fontFamily:{display:['Space Grotesk','sans-serif'],body:['Inter','sans-serif'],mono:['JetBrains Mono','monospace']}}}}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body grid-bg">
+<canvas id="neural-bg" aria-hidden="true"></canvas><div class="vignette" aria-hidden="true"></div>
+
+<header class="fixed top-0 inset-x-0 z-40 border-b border-white/5 bg-void/75 backdrop-blur-xl">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<a href="index.html" class="font-mono text-sm group flex items-center gap-2"><span class="text-amber group-hover:text-cyan transition-colors">[</span> <span class="font-bold tracking-wider text-ink">KRITIK PRABHAKAR</span> <span class="text-amber group-hover:text-cyan transition-colors">]</span><span class="text-muted hidden xl:inline font-normal"> // AI/ML Developer & Engineer</span></a>
+<nav id="nav-menu" aria-label="Main navigation" class="hidden md:flex flex-col md:flex-row gap-1 md:gap-7 font-mono text-xs absolute md:static top-full left-0 right-0 bg-void md:bg-transparent px-6 md:px-0 py-4 md:py-0 border-b md:border-0 border-white/5">
+<a href="index.html" class="nav-link py-2 md:py-0">home</a>
+<a href="about.html" class="nav-link py-2 md:py-0">about</a>
+<a href="projects.html" class="nav-link active py-2 md:py-0" aria-current="page">projects</a>
+<a href="skills.html" class="nav-link py-2 md:py-0">skills</a>
+<a href="education.html" class="nav-link py-2 md:py-0">education</a>
+<a href="contact.html" class="nav-link py-2 md:py-0">contact</a>
+</nav>
+<button id="nav-toggle" type="button" aria-label="Toggle menu" aria-controls="nav-menu" aria-expanded="false" class="md:hidden border border-white/10 rounded-lg px-3 py-2 font-mono text-xs">menu</button>
+</div>
+</header>
+
+<main class="max-w-7xl mx-auto px-6 pt-36 pb-28">
+<p class="font-mono text-amber text-sm reveal">// work.list()</p>
+<h1 class="font-display text-4xl sm:text-6xl font-bold mt-3 reveal">Featured <span class="gradient-text">Projects</span></h1>
+<p class="text-muted mt-4 max-w-2xl text-base leading-relaxed reveal">Production-ready deep learning models, computer vision pipelines, NLP & speech translation architectures, and MERN full-stack platforms.</p>
+
+<!-- Interactive Search & Category Filter Controls -->
+<div class="flex flex-wrap items-center justify-between gap-4 mt-10 reveal">
+  <div class="flex flex-wrap gap-3 font-mono text-xs" id="project-filters">
+    <button class="btn btn-primary filter-btn active" data-filter="all">All Projects (5)</button>
+    <button class="btn filter-btn" data-filter="cv">Computer Vision</button>
+    <button class="btn filter-btn" data-filter="nlp">NLP & Speech</button>
+    <button class="btn filter-btn" data-filter="fullstack">Full-Stack & MERN</button>
+  </div>
+  
+  <div class="w-full sm:w-auto">
+    <input type="text" id="project-search-input" placeholder="🔍 Search projects or tech (e.g. OpenCV, CNN, RNN, Flask, React)..." class="w-full sm:w-80 bg-black/40 border border-white/10 rounded-xl px-4 py-2.5 font-mono text-xs text-ink focus:outline-none focus:border-cyan">
+  </div>
+</div>
+
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-10" id="projects-grid">
+
+<!-- Project 1 -->
+<article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between" data-category="cv" data-search="facial emotion recognition system cnn deep learning opencv tensorflow keras python webcam video">
+  <div>
+    <div class="flex items-center justify-between">
+      <p class="font-mono text-xs text-amber font-semibold">01 // COMPUTER VISION</p>
+      <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-cyan/10 text-cyan border border-cyan/20">7 Emotion Classes</span>
+    </div>
+    <h2 class="font-display text-2xl font-bold mt-4 text-ink">Facial Emotion Recognition System</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4">
+      Real-time Facial Emotion Recognition system detecting human faces using OpenCV Haar Cascades and classifying expressions into seven categories (Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise) using a trained CNN on 48×48 grayscale facial images. Supports video input and live webcam detection.
+    </p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="tag">Python</span>
+      <span class="tag">TensorFlow</span>
+      <span class="tag">Keras</span>
+      <span class="tag">OpenCV</span>
+      <span class="tag">NumPy</span>
+      <span class="tag">CNN</span>
+    </div>
+  </div>
+  <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+    <a class="btn py-2 px-3.5 text-xs" href="https://github.com/kritikprabhakar" target="_blank">GitHub →</a>
+    <button class="btn py-2 px-3.5 text-xs border-cyan/40 text-cyan open-spec-btn" 
+            data-title="Facial Emotion Recognition System" 
+            data-desc="Real-time face detection with OpenCV Haar Cascade. Pipeline uses 48x48 grayscale image normalization, data augmentation, Conv2D, Batch Normalization, Max Pooling, Dropout, and Dense classification layers. Evaluated with Confusion Matrix and Classification Report for 7 emotion classes: Angry, Disgust, Fear, Happy, Neutral, Sad, Surprise." 
+            data-metrics="Emotions: 7 Classes | Input: 48x48 Grayscale | Arch: CNN + Haar Cascade | Stack: TensorFlow, OpenCV">View Spec ⚡</button>
+  </div>
+</article>
+
+<!-- Project 2 -->
+<article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between" data-category="cv" data-search="crop disease detection deep learning agricultural ai cnn tensorflow tensorflow lite fastapi react react native gcp potato leaves">
+  <div>
+    <div class="flex items-center justify-between">
+      <p class="font-mono text-xs text-amber font-semibold">02 // AI FOR AGRICULTURE</p>
+      <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-emerald-400/10 text-emerald-400 border border-emerald-400/20">TF Lite + Cloud</span>
+    </div>
+    <h2 class="font-display text-2xl font-bold mt-4 text-ink">Crop Disease Detection</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4">
+      AI-powered system identifying Early Blight, Late Blight, and healthy potato leaves using Digital Image Processing & CNNs. Designed with dataset preparation, model training, FastAPI backend serving, React.js web UI, React Native mobile app architecture, and TensorFlow Lite conversion for resource-constrained environments.
+    </p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="tag">Python</span>
+      <span class="tag">TensorFlow</span>
+      <span class="tag">CNN</span>
+      <span class="tag">TF Lite</span>
+      <span class="tag">FastAPI</span>
+      <span class="tag">React.js</span>
+      <span class="tag">GCP</span>
+    </div>
+  </div>
+  <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+    <a class="btn py-2 px-3.5 text-xs" href="https://github.com/kritikprabhakar" target="_blank">GitHub →</a>
+    <button class="btn py-2 px-3.5 text-xs border-cyan/40 text-cyan open-spec-btn" 
+            data-title="Crop Disease Detection Using Deep Learning" 
+            data-desc="Detects Early Blight, Late Blight, and Healthy potato leaves to reduce crop loss. Full pipeline includes dataset preparation, augmentation, CNN model optimization, TensorFlow Lite mobile conversion, FastAPI serving API, React web frontend, and GCP deployment." 
+            data-metrics="Target: Potato Leaves | Optimization: TF Lite | API: FastAPI | Frontend: React & Mobile | Cloud: GCP">View Spec ⚡</button>
+  </div>
+</article>
+
+<!-- Project 3 -->
+<article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between" data-category="nlp" data-search="text emotion detection nlp rnn recurrent neural networks text classification tokenization embeddings keras python">
+  <div>
+    <div class="flex items-center justify-between">
+      <p class="font-mono text-xs text-amber font-semibold">03 // NLP & RECURRENT NEURAL NETWORKS</p>
+      <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-violet/10 text-violet border border-violet/20">RNN Sequence Model</span>
+    </div>
+    <h2 class="font-display text-2xl font-bold mt-4 text-ink">Text Emotion Detection Using NLP</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4">
+      NLP-based emotion recognition system analyzing textual input and predicting emotional context. Applies text preprocessing, tokenization, and word embeddings feeding into a Recurrent Neural Network (RNN) architecture to learn sequential and contextual language patterns for multiclass emotion analysis.
+    </p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="tag">Python</span>
+      <span class="tag">NLP</span>
+      <span class="tag">RNN</span>
+      <span class="tag">TensorFlow/Keras</span>
+      <span class="tag">Pandas</span>
+      <span class="tag">Embeddings</span>
+    </div>
+  </div>
+  <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+    <a class="btn py-2 px-3.5 text-xs" href="https://github.com/kritikprabhakar" target="_blank">GitHub →</a>
+    <button class="btn py-2 px-3.5 text-xs border-cyan/40 text-cyan open-spec-btn" 
+            data-title="Text Emotion Detection Using NLP & RNN" 
+            data-desc="Transform raw textual data into sequential word embeddings processed by Recurrent Neural Networks (RNNs) for learning temporal and contextual text semantics. Demonstrates deep learning for multiclass textual emotion classification." 
+            data-metrics="Core Concepts: Tokenization, Word Embeddings, Sequential Processing, RNN Layers, Emotion Categorization">View Spec ⚡</button>
+  </div>
+</article>
+
+<!-- Project 4 -->
+<article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between" data-category="nlp" data-search="multilingual speech translation system speech recognition python flask rest apis indian languages hindi punjabi urdu bengali docker kubernetes">
+  <div>
+    <div class="flex items-center justify-between">
+      <p class="font-mono text-xs text-amber font-semibold">04 // SPEECH RECOGNITION & TRANSLATION</p>
+      <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-sky-400/10 text-sky-400 border border-sky-400/20">Flask + Docker + K8s</span>
+    </div>
+    <h2 class="font-display text-2xl font-bold mt-4 text-ink">Multilingual Speech Translation System</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4">
+      Multilingual speech-to-text and translation application supporting major Indian languages (Hindi, Punjabi, Urdu, Bengali, Gujarati, Marathi, Tamil, Telugu, Malayalam, Kannada, etc.). Accepts direct voice recording or audio upload, processed via Flask backend REST API endpoints, speech recognition, and translation pipelines.
+    </p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="tag">Python</span>
+      <span class="tag">Flask</span>
+      <span class="tag">SpeechRecognition</span>
+      <span class="tag">Translation APIs</span>
+      <span class="tag">Docker</span>
+      <span class="tag">Kubernetes</span>
+    </div>
+  </div>
+  <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+    <a class="btn py-2 px-3.5 text-xs" href="https://github.com/kritikprabhakar" target="_blank">GitHub →</a>
+    <button class="btn py-2 px-3.5 text-xs border-cyan/40 text-cyan open-spec-btn" 
+            data-title="Multilingual Speech Translation System" 
+            data-desc="Supports direct microphone recording and audio file uploads. Flask REST API processes incoming audio streams, converts speech to text, and translates into target Indian regional languages. Containerized with Docker and ready for Kubernetes deployment." 
+            data-metrics="Languages: Hindi, Punjabi, Urdu, Bengali, Marathi, Tamil, Telugu, etc. | Backend: Flask REST API | DevOps: Docker & Kubernetes">View Spec ⚡</button>
+  </div>
+</article>
+
+<!-- Project 5 -->
+<article class="panel panel-hover rounded-2xl p-8 reveal flex flex-col justify-between" data-category="fullstack" data-search="socialyse mern social media platform mongodb express react node js fullstack instagram web development rest apis">
+  <div>
+    <div class="flex items-center justify-between">
+      <p class="font-mono text-xs text-amber font-semibold">05 // MERN FULL-STACK PLATFORM</p>
+      <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-pink/10 text-pink border border-pink/20">MongoDB + Express + React + Node</span>
+    </div>
+    <h2 class="font-display text-2xl font-bold mt-4 text-ink">Socialyse — MERN Social Platform</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4">
+      Full-stack social networking platform inspired by modern applications like Instagram. Features user authentication, interactive profile management, post feed creation, content sharing, likes/comments interactions, and database persistence. Highlights software engineering capabilities alongside AI/ML projects.
+    </p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="tag">MongoDB</span>
+      <span class="tag">Express.js</span>
+      <span class="tag">React.js</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">REST APIs</span>
+    </div>
+  </div>
+  <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between">
+    <a class="btn py-2 px-3.5 text-xs" href="https://github.com/kritikprabhakar" target="_blank">GitHub →</a>
+    <button class="btn py-2 px-3.5 text-xs border-cyan/40 text-cyan open-spec-btn" 
+            data-title="Socialyse — MERN Social Media Platform" 
+            data-desc="Complete end-to-end web application combining React frontend interactive experiences with Node/Express REST backend APIs, JWT authentication, MongoDB document storage, and social feed networking features." 
+            data-metrics="Stack: MERN (MongoDB, Express, React, Node.js) | Features: Auth, Profiles, Feeds, Interactions, REST APIs">View Spec ⚡</button>
+  </div>
+</article>
+
+</div>
+</main>
+
+<!-- Project Spec Modal -->
+<div class="project-modal-overlay" id="project-modal">
+  <div class="project-modal-card">
+    <button class="absolute top-5 right-5 text-muted hover:text-ink font-mono text-base" id="close-modal-btn">✕</button>
+    <p class="font-mono text-xs text-amber font-semibold">// PROJECT_SPECIFICATION</p>
+    <h2 class="font-display text-2xl font-bold mt-2 text-ink" id="modal-title">Project Title</h2>
+    <p class="text-muted text-sm leading-relaxed mt-4" id="modal-desc">Project details description here.</p>
+    <div class="mt-6 p-4 rounded-xl bg-black/50 border border-white/10 font-mono text-xs text-cyan" id="modal-metrics">
+      Metrics & Tech Stack details
+    </div>
+    <div class="mt-6 flex justify-end">
+      <button class="btn btn-primary py-2 px-4 text-xs" id="close-modal-action">Close Spec</button>
+    </div>
+  </div>
+</div>
+
+<footer class="border-t border-white/5 py-10 bg-void">
+<div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row gap-4 justify-between items-center text-muted font-mono text-xs">
+  <p>© <span id="year"></span> KRITIK PRABHAKAR // Built for intelligent systems.</p>
+  <p class="text-amber">Python · TensorFlow · OpenCV · RNN · Flask · MERN · DevOps</p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+const filterBtns = qa('.filter-btn');
+const projectCards = qa('#projects-grid article');
+const searchInput = q('#project-search-input');
+
+function filterProjects() {
+  const cat = q('.filter-btn.active').dataset.filter;
+  const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+  projectCards.forEach(card => {
+    const matchesCat = (cat === 'all' || card.dataset.category === cat);
+    const matchesSearch = !query || card.dataset.search.includes(query) || card.textContent.toLowerCase().includes(query);
+
+    if (matchesCat && matchesSearch) {
+      card.style.display = 'flex';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('btn-primary', 'active'));
+    btn.classList.add('btn-primary', 'active');
+    filterProjects();
+  });
+});
+
+searchInput?.addEventListener('input', filterProjects);
+
+const modal = q('#project-modal');
+const modalTitle = q('#modal-title');
+const modalDesc = q('#modal-desc');
+const modalMetrics = q('#modal-metrics');
+
+qa('.open-spec-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    modalTitle.textContent = btn.dataset.title;
+    modalDesc.textContent = btn.dataset.desc;
+    modalMetrics.textContent = `[METRICS & DETAILS] ${btn.dataset.metrics}`;
+    modal.classList.add('open');
+  });
+});
+
+q('#close-modal-btn')?.addEventListener('click', () => modal.classList.remove('open'));
+q('#close-modal-action')?.addEventListener('click', () => modal.classList.remove('open'));
+modal?.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+</script>
+</body>
+</html>
