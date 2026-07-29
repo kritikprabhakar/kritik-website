@@ -21,3 +21,4 @@ Tailwind is loaded through its CDN for zero-build setup. Custom animations/style
 The contact form currently uses `mailto:`; replace its action with your own backend or form endpoint for production.
 # Kritik-Portfolio
 # kritik-website
+# kritik-website
