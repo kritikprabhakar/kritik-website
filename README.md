@@ -20,3 +20,4 @@ Home, About, Projects, Skills, Experience, Education, Contact.
 Tailwind is loaded through its CDN for zero-build setup. Custom animations/styles live in `css/style.css` and `js/main.js`.
 The contact form currently uses `mailto:`; replace its action with your own backend or form endpoint for production.
 # Kritik-Portfolio
+# kritik-website
